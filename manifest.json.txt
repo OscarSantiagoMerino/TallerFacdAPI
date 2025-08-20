@@ -1,0 +1,17 @@
+{
+  "name": "TallerFACD",
+  "type": "plumber",
+  "entrypoint": "plumber.R",
+  "packages": [
+    "plumber",
+    "stats"
+  ],
+  "version": "1.0.0",
+  "description": "API para predecir supervivencia en Titanic usando modelo logístico",
+  "authors": [
+    {
+      "name": "Oscar Santiago Merino Suarez",
+      "role": "cre"
+    }
+  ]
+}
